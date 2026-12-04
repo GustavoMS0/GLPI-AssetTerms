@@ -19,6 +19,7 @@ Ativos › Termos de Responsabilidade › [ NB-COLAB01            ▾ ]
 
 | Versão do GLPI | Suporte |
 |---|---|
+| **12.0.x** | ✅ |
 | **11.0.x** | ✅ |
 | **10.0.x** | ✅ |
 
@@ -29,8 +30,8 @@ PHP 7.4 ou mais novo (o mínimo do GLPI 10.0; o GLPI 11 já exige PHP 8.2).
 ## Funcionalidades
 
 - **Dois caminhos para o mesmo formulário:**
-  - **Menu Ativos › Termos de Responsabilidade:** escolha o computador e preencha, sem abrir a ficha. A página também lista os termos que **aguardam assinatura** em todos os computadores e os **termos arquivados** em PDF (emitidos a partir da v1.5.1, com busca por equipamento, colaborador ou código);
-  - **aba "Termo de Responsabilidade"** em cada computador.
+  - **Menu Ativos › Termos de Responsabilidade:** escolha o **tipo de equipamento** (`Computador`, `Telefone / Smartphone`, `Monitor` ou `Periférico / Dispositivo`) e o equipamento, sem abrir a ficha. A página também lista os termos que **aguardam assinatura** em todos os ativos visíveis e os **termos arquivados** em PDF (emitidos a partir da v1.5.1, com busca por equipamento, colaborador ou código);
+  - **aba "Termo de Responsabilidade"** diretamente na ficha de **Computadores**, **Telefones**, **Monitores** e **Periféricos**.
 - **Três ações:**
   - **entrega ao colaborador;**
   - **devolução à TI;**
