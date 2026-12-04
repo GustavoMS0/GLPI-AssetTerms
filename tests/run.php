@@ -178,7 +178,7 @@ function seed_base_data(): void
 // =====================================================================
 seed_base_data();
 $ver = plugin_version_assetterms();
-$t->assertSame('1.6.0-rc1', $ver['version'], 'setup.php declara versão 1.6.0-rc1');
+$t->assertSame('1.6.0', $ver['version'], 'setup.php declara versão 1.6.0');
 $t->assertSame('7.4', $ver['requirements']['php']['min'], 'PHP mínimo 7.4');
 
 $expectedPages = [

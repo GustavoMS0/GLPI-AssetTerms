@@ -1,6 +1,10 @@
 # Changelog
 
-## [1.6.0-rc1] - 2026-11-18
+## [1.6.0] - 2026-12-04
+
+### Agradecimentos
+
+- Agradecimento especial à **Karen Moraes (`@karenMoraes2021`)** pela proposta detalhada na issue #5, pelas sugestões de usabilidade para múltiplos equipamentos e pela validação em ambiente real com GLPI 11 e PHP 8.4.
 
 ### Adicionado
 

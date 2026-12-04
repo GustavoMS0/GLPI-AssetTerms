@@ -10,8 +10,8 @@
          <pt>Termos de entrega e devolução de equipamentos em PDF, assinados na tela ou por link.</pt>
       </short>
       <long>
-         <en>Creates equipment delivery and return terms from the computer card. The employee signs on screen (drawn or typed name) or later through a link, logged in with their own GLPI account. The PDF is archived in the computer Documents tab, and the user and status of the computer are updated automatically. Includes an accessories checklist, a sequential document code per entity, a configurable company text, logo and colour, and an optional document control (ISO) header. Simple electronic signature. Interface in Brazilian Portuguese.</en>
-         <pt>Gera termos de entrega e de devolução de equipamentos a partir da ficha do computador. O colaborador assina na tela (desenhando ou digitando o nome) ou depois pelo link, entrando com o próprio usuário do GLPI. O PDF fica na aba Documentos do computador, e o usuário e o status do equipamento são atualizados sozinhos. Inclui checklist de acessórios, código do documento sequencial por entidade, texto, logo e cor da empresa configuráveis e cabeçalho opcional de controle de documentos (ISO). Assinatura eletrônica simples.</pt>
+         <en>Creates equipment delivery and return terms from Computers, Phones, Monitors and Peripherals cards. The employee signs on screen (drawn or typed name) or later through a link, logged in with their own GLPI account. The PDF is archived in the equipment Documents tab, and the user and status of the asset are updated automatically. Includes an accessories checklist, a sequential document code per entity, a configurable company text, logo and colour, and an optional document control (ISO) header. Simple electronic signature. Interface in Brazilian Portuguese.</en>
+         <pt>Gera termos de entrega e de devolução de equipamentos a partir da ficha de Computadores, Telefones/Smartphones, Monitores e Periféricos. O colaborador assina na tela (desenhando ou digitando o nome) ou depois pelo link, entrando com o próprio usuário do GLPI. O PDF fica na aba Documentos do ativo, e o usuário e o status do equipamento são atualizados sozinhos. Inclui checklist de acessórios, código do documento sequencial por entidade, texto, logo e cor da empresa configuráveis e cabeçalho opcional de controle de documentos (ISO). Assinatura eletrônica simples.</pt>
       </long>
    </description>
    <homepage>https://github.com/GustavoMS0/GLPI-AssetTerms</homepage>
@@ -23,14 +23,19 @@
    </authors>
    <versions>
       <version>
-         <num>1.5.5</num>
-         <compatibility>~11.0</compatibility>
-         <download_url>https://github.com/GustavoMS0/GLPI-AssetTerms/releases/download/v1.5.5/assetterms-1.5.5.zip</download_url>
+         <num>1.6.0</num>
+         <compatibility>~12.0</compatibility>
+         <download_url>https://github.com/GustavoMS0/GLPI-AssetTerms/releases/download/v1.6.0/assetterms-1.6.0.zip</download_url>
       </version>
       <version>
-         <num>1.5.5</num>
+         <num>1.6.0</num>
+         <compatibility>~11.0</compatibility>
+         <download_url>https://github.com/GustavoMS0/GLPI-AssetTerms/releases/download/v1.6.0/assetterms-1.6.0.zip</download_url>
+      </version>
+      <version>
+         <num>1.6.0</num>
          <compatibility>~10.0</compatibility>
-         <download_url>https://github.com/GustavoMS0/GLPI-AssetTerms/releases/download/v1.5.5/assetterms-1.5.5.zip</download_url>
+         <download_url>https://github.com/GustavoMS0/GLPI-AssetTerms/releases/download/v1.6.0/assetterms-1.6.0.zip</download_url>
       </version>
    </versions>
    <langs>
